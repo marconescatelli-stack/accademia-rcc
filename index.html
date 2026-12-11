@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- KC-BUILD: prenota-online v1.0 · 2026-12-11 · LINK DI PRENOTAZIONE PRIME LEZIONI + VIA "LEZIONE DI PROVA" (Marco 11 dic: "perché prova? Prenota la Prima Lezione, la tua prima esperienza"; "inserire i link di prenotazione prime lezioni su sito dell'accademia"): il bottone "Prenota" del menu e i bottoni "Prenota la Prima Lezione" non aprono più WhatsApp ma la prenotazione online su kataclimb.com (inizia, inizia-giovani, inizia-minori, inizia-famiglia) oppure la scelta in home (/#prenota). WhatsApp resta nei Contatti. -->
 <!-- KC-BUILD: menu-iscrizione v1.2 · 2026-12-04 · PERCORSI INTERIORI NEL MENU PRINCIPALE (Marco 3 dic): nuova voce "Percorsi interiori" subito dopo Percorsi, → /percorsi-interiori/ (intensivi con Marco, modulo "Raccontami di te" su kataclimb.com). Nient'altro toccato. -->
 <!-- KC-BUILD: menu-iscrizione v1.1 · 2026-11-19 · PER ARRAMPICATORI NEL MENU PRINCIPALE (Marco 19 nov: "mettilo in home nel menù principale"): nuova voce "Per arrampicatori" subito dopo Percorsi, → kataclimb.com/arrampichi-gia.html (le nove domande). La voce "Arrampichi già" dentro la tendina Percorsi resta. Nient'altro toccato. -->
 <!-- KC-BUILD: sito-index v1.13 · 2026-11-06 · card Arrampichi già: inquadratura della foto più in alto (object-position 18%) così l'arrampicatore in volo resta dentro (Marco 6 nov). CUMULA v1.12 (riga sotto). -->
@@ -89,7 +90,7 @@
     <a class="logo" href="/" aria-label="Accademia ArrampiKata RCC — Home">
       <img src="/assets/img/logo-rcc.png" alt="Accademia ArrampiKata RCC" width="227" height="114">
     </a>
-    <a href="https://wa.me/393318743953?text=Ciao!%20Vorrei%20prenotare%20una%20lezione%20di%20prova." class="nav-prenota" target="_blank" rel="noopener">Prenota</a>
+    <a href="/#prenota" class="nav-prenota">Prenota</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-pietre"><span class="barre" aria-hidden="true"></span>Menu</button>
     <nav aria-label="Menu principale">
       <ul class="nav-links" id="menu-pietre">
@@ -137,7 +138,7 @@
     <h1>Accademia di<br>ArrampiKata RCC</h1>
     <p class="hero-sub">Stare in verticale, elevandosi.<br>Corpo. Relazione. Direzione.</p>
     <div class="hero-ctas">
-      <a class="btn btn-primary" href="https://wa.me/393318743953?text=Ciao!%20Vorrei%20prenotare%20una%20lezione%20di%20prova." target="_blank" rel="noopener">Prenota la Prima Lezione</a>
+      <a class="btn btn-primary" href="#prenota">Prenota la Prima Lezione</a>
       <a class="btn btn-outline" href="/percorsi-arrampicata-adulti/">Scopri i Percorsi</a>
       <a class="btn btn-outline" href="https://kataclimb.com/orari.html" target="_blank" rel="noopener">Calendario Accademia</a>
     </div>
@@ -560,11 +561,15 @@
 <!-- ========== CTA PRENOTA ========== -->
 <section class="block cta-section" id="prenota">
   <div class="block-inner">
-    <h2 class="section-title">Prenota la tua prima lezione</h2>
-    <p>Una lezione di prova per scoprire il metodo KataClimb: <strong>25€</strong> adulti, <strong>20€</strong> giovani 18–24, <strong>15€</strong> ragazzi, <strong>10€</strong> bambini. Senza vincoli, senza abbonamento.</p>
-    <a class="btn btn-primary" href="https://wa.me/393318743953?text=Ciao!%20Vorrei%20prenotare%20una%20lezione%20di%20prova." target="_blank" rel="noopener">Prenota su WhatsApp</a>
-    <p style="margin-top: 24px;"><a class="btn-link-arrow" href="https://kataclimb.com/inizia-giovani.html" target="_blank" rel="noopener">Hai 18–24 anni? Prenota online la Prima Lezione Giovani a 20€ →</a></p>
-    <p style="margin-top: 12px;"><a class="btn-link-arrow" href="https://kataclimb.com/orari.html" target="_blank" rel="noopener">Guarda il Calendario Accademia — giorni e orari di tutti i corsi →</a></p>
+    <h2 class="section-title">Prenota la tua Prima Lezione</h2>
+    <p>La Prima Lezione è la tua prima esperienza del metodo KataClimb: <strong>25€</strong> adulti, <strong>20€</strong> giovani 18–24, <strong>15€</strong> ragazzi, <strong>10€</strong> bambini. Senza vincoli, senza abbonamento.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://kataclimb.com/inizia.html">Adulti · 25€</a>
+      <a class="btn btn-primary" href="https://kataclimb.com/inizia-giovani.html">Giovani 18–24 · 20€</a>
+      <a class="btn btn-primary" href="https://kataclimb.com/inizia-minori.html">Bambini 10€ · Ragazzi 15€</a>
+      <a class="btn btn-primary" href="https://kataclimb.com/inizia-famiglia.html">Genitore e figlio, in contemporanea</a>
+    </div>
+    <p style="margin-top: 24px;"><a class="btn-link-arrow" href="https://kataclimb.com/orari.html" target="_blank" rel="noopener">Guarda il Calendario Accademia — giorni e orari di tutti i corsi →</a></p>
   </div>
 </section>
 
