@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- KC-BUILD: feste-bambini v1.0 · 2026-12-21 · PAGINA FESTE SUL SITO (Marco 21 dic: "per trovare le feste bambini sul sito devi essere un mostro, perché bisognerebbe andare sul calendario… farei una pagina dedicata alle feste bambini che poi, cliccando prenota, vanno alla prenotazione… lo metterei sul menu principale"): pagina NUOVA /feste-bambini-arrampicata/, indicizzata e in sitemap. Racconta la Festa ed Esperienza Arrampicata del sabato mattina (tre formule, da 8 a 20 bambini, come funziona, torta) con le regole già decise il 7 nov e il 14 dic 2026; il bottone "Scegli il sabato e prenota" porta a kataclimb.com/festa.html, che mostra i sabati liberi e incassa. Voce "Feste" nel menu principale, dopo Calendario. Nessun dato dal DB in questa pagina: prezzi e orari sono scritti qui e devono restare uguali a festa.html. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feste di Compleanno con Arrampicata per Bambini a Roma | Accademia RCC</title>
+<meta name="description" content="Festa ed Esperienza Arrampicata all'Accademia RCC di Roma La Storta: il sabato mattina la sala e la struttura sono tutte per il vostro gruppo, con i nostri istruttori. Da 8 a 20 bambini, da 10€ a bambino. Si prenota online.">
+<link rel="canonical" href="https://palestra-arrampicata-roma.it/feste-bambini-arrampicata/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
+<link rel="shortcut icon" href="/assets/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#ff6b1a">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://palestra-arrampicata-roma.it/feste-bambini-arrampicata/">
+<meta property="og:title" content="Festa ed Esperienza Arrampicata | Accademia RCC">
+<meta property="og:description" content="Il sabato mattina la sala e la struttura sono tutte per il vostro gruppo, con i nostri istruttori. Da 8 a 20 bambini, da 10€ a bambino. Si prenota online.">
+<meta property="og:image" content="https://palestra-arrampicata-roma.it/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marco_nescatelli">
+<meta name="twitter:image" content="https://palestra-arrampicata-roma.it/assets/img/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css?v15">
+<style>
+.festa-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--space-4);align-items:center;margin-top:var(--space-4)}
+.festa-intro img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:6px;display:block}
+.festa-intro p{font-size:17px;line-height:1.7;color:var(--ink);margin:0 0 16px}
+.festa-intro p.voce{font-family:var(--font-display);font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--ink);border-left:3px solid var(--terracotta);padding-left:16px;margin:24px 0 0}
+@media (max-width:760px){.festa-intro{grid-template-columns:1fr}.festa-intro img{max-height:300px}}
+.formule-festa{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--space-4);margin-top:var(--space-4)}
+.formula{border:1px solid var(--line);border-top:3px solid var(--terracotta);background:#fff;padding:22px 22px 20px;border-radius:4px}
+.formula p.quando{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin:0 0 8px}
+.formula h3{font-family:var(--font-display);font-size:24px;margin:0 0 10px;color:var(--ink)}
+.formula p.prezzo{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--ink);margin:0;line-height:1.2}
+.formula p.prezzo span{font-family:var(--font-body,inherit);font-size:15px;font-weight:400;color:var(--ink-soft)}
+.formula p.minimo{font-size:14.5px;color:var(--ink-soft);margin:10px 0 0;line-height:1.5}
+.quota{margin-top:var(--space-4);padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--terracotta);background:#fff;font-size:16px;line-height:1.65;color:var(--ink);max-width:var(--w-text)}
+.condizioni-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:var(--space-4);margin-top:var(--space-4)}
+.condizioni-grid h3{font-family:var(--font-display);font-size:19px;margin:0 0 6px;color:var(--ink)}
+.condizioni-grid p{font-size:15px;color:var(--ink-soft);line-height:1.6;margin:0}
+.condizioni-grid .num{font-family:var(--font-display);font-size:15px;font-weight:700;color:var(--terracotta);letter-spacing:.08em;margin:0 0 4px}
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-wrap">
+    <a class="logo" href="/" aria-label="Accademia ArrampiKata RCC — Home">
+      <img src="/assets/img/logo-rcc.png" alt="Accademia ArrampiKata RCC" width="227" height="114">
+    </a>
+    <a href="https://kataclimb.com/festa.html" class="nav-prenota">Prenota</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-pietre"><span class="barre" aria-hidden="true"></span>Menu</button>
+    <nav aria-label="Menu principale">
+      <ul class="nav-links" id="menu-pietre">
+        <li class="has-sub">
+          <button class="stone stone-btn" type="button" aria-expanded="false" aria-haspopup="true">Percorsi <span class="freccia" aria-hidden="true">▾</span></button>
+          <ul class="sub">
+            <li><a href="/percorsi-arrampicata-adulti/">Adulti</a></li>
+            <li><a href="/corso-giovani-18-24/">Giovani 18–24</a></li>
+            <li><a href="/corso-senior-over-60/">Senior 60+</a></li>
+            <li><a href="/corsi-arrampicata-bambini/">Bambini 6–11</a></li>
+            <li><a href="/corsi-arrampicata-ragazzi/">Ragazzi 12–17</a></li>
+            <li><a href="/veterani-accademia/">Veterani</a></li>
+            <li><a href="/#arrampichi-gia">Arrampichi già</a></li>
+          </ul>
+        </li>
+        <li><a href="/percorsi-interiori/" class="stone">Percorsi interiori</a></li>
+        <li><a href="https://kataclimb.com/arrampichi-gia.html" class="stone">Per arrampicatori</a></li>
+        <li><a href="https://kataclimb.com/orari.html" class="stone" target="_blank" rel="noopener">Calendario</a></li>
+        <li><a href="/feste-bambini-arrampicata/" class="stone active">Feste</a></li>
+        <li class="has-sub">
+          <button class="stone stone-btn" type="button" aria-expanded="false" aria-haspopup="true">Eventi <span class="freccia" aria-hidden="true">▾</span></button>
+          <ul class="sub">
+            <li><a href="https://kataclimb.com/eventi.html" target="_blank" rel="noopener">Eventi</a></li>
+            <li><a href="/katacamp-arrampicata-estero/">Viaggi KataCamp</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <button class="stone stone-btn" type="button" aria-expanded="false" aria-haspopup="true">Metodo <span class="freccia" aria-hidden="true">▾</span></button>
+          <ul class="sub">
+            <li><a href="/metodo-kataclimb/">Metodo KataClimb</a></li>
+            <li><a href="/libro-scalare-impossibile/">Libro</a></li>
+            <li><a href="/diventa-istruttore/">Diventa Istruttore</a></li>
+          </ul>
+        </li>
+        <li><a href="/progetti-scolastici/" class="stone">Scuole</a></li>
+        <li><a href="/#contatti" class="stone">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="block-inner">
+    <p class="eyebrow">Il sabato mattina · compleanni e gruppi di bambini</p>
+    <h1 class="page-title">Festa ed Esperienza Arrampicata</h1>
+    <p class="page-sub">Il sabato mattina la sala e la struttura sono tutte per il vostro gruppo, con i nostri istruttori.</p>
+    <p style="margin-top: 24px;"><a class="btn btn-primary" href="https://kataclimb.com/festa.html">Scegli il sabato e prenota</a></p>
+  </div>
+</section>
+
+<section class="block percorso-bg" id="cose">
+  <div class="block-inner">
+    <p class="eyebrow">Cos'è</p>
+    <h2 class="section-title">Una festa che è anche una lezione</h2>
+    <div class="festa-intro">
+      <div>
+        <p>Un compleanno, un gruppo di amici, una mattina da ricordare: per un sabato mattina l'Accademia è tutta per voi. I bambini arrampicano e giocano insieme ai nostri istruttori, con esercizi e circuiti su parete con materassi paracadute.</p>
+        <p>È un'esperienza vera di arrampicata con il metodo KataClimb. Attraverso il gioco e le relazioni ogni bambino impara ad ascoltarsi — l'equilibrio, l'atterraggio, la fiducia — e torna a casa con qualcosa che ha scoperto di saper fare.</p>
+        <p class="voce">Il numero dei bambini è importante: in base a quanti sono reclutiamo gli istruttori, così da offrire a ogni bambino l'esperienza migliore. Più bambini ci sono, più hanno bisogno di essere seguiti.</p>
+      </div>
+      <img src="/assets/img/photo-bambini-arrampicata.jpg" alt="Bambini che arrampicano all'Accademia RCC di Roma" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="block" id="formule" style="scroll-margin-top: 110px;">
+  <div class="block-inner">
+    <p class="eyebrow">Le formule</p>
+    <h2 class="section-title">Tre durate, il prezzo è a bambino</h2>
+    <p class="section-lead">Sempre di sabato mattina, una festa per sabato. Da 8 a 20 bambini.</p>
+    <div class="formule-festa">
+      <div class="formula">
+        <p class="quando">Sabato · 11:00–12:00</p>
+        <h3>Un'ora</h3>
+        <p class="prezzo">10€ <span>a bambino</span></p>
+        <p class="minimo">Con 8 bambini: 80€</p>
+      </div>
+      <div class="formula">
+        <p class="quando">Sabato · 10:30–12:00</p>
+        <h3>Un'ora e mezza</h3>
+        <p class="prezzo">15€ <span>a bambino</span></p>
+        <p class="minimo">Con 8 bambini: 120€</p>
+      </div>
+      <div class="formula">
+        <p class="quando">Sabato · 10:00–12:00</p>
+        <h3>Due ore</h3>
+        <p class="prezzo">20€ <span>a bambino</span></p>
+        <p class="minimo">Con 8 bambini: 160€</p>
+      </div>
+    </div>
+    <p class="quota"><strong>La quota minima è di 8 bambini.</strong> Alla prenotazione si pagano i bambini sicuri, almeno 8. Quando sapete il numero definitivo aggiungete gli altri e pagate la differenza online, dal link che ricevete nella mail di conferma, fino a 4 giorni prima della festa. Se poi vengono meno bambini di quelli pagati, la quota resta all'Accademia.</p>
+    <p style="margin-top: 28px;"><a class="btn btn-primary" href="https://kataclimb.com/festa.html">Scegli il sabato e prenota</a></p>
+  </div>
+</section>
+
+<section class="block percorso-bg" id="come-funziona" style="scroll-margin-top: 110px;">
+  <div class="block-inner">
+    <p class="eyebrow">Come funziona</p>
+    <h2 class="section-title">Dalla prenotazione alla torta</h2>
+    <div class="condizioni-grid">
+      <div><p class="num">1</p><h3>Scegliete formula e sabato</h3><p>Nella prenotazione online vedete i sabati liberi e quelli già presi. Si prenota almeno una settimana prima. Gli orari sono pochi e si riempiono in fretta: appena sapete quando potete venire, prenotate subito.</p></div>
+      <div><p class="num">2</p><h3>Pagate online: il sabato è vostro</h3><p>La data si blocca con il pagamento. Indicate i bambini sicuri, almeno 8, e ricevete la conferma per email.</p></div>
+      <div><p class="num">3</p><h3>Aggiungete i bambini quando sapete il numero</h3><p>Dal link nella mail di conferma aggiungete gli altri bambini e li pagate online, fino a 4 giorni prima della festa. Il numero ci serve in anticipo: è su quello che chiamiamo gli istruttori.</p></div>
+      <div><p class="num">4</p><h3>Spostare o annullare</h3><p>Fino a una settimana prima; con il gruppo minimo di 8 bambini, fino a 4 giorni prima, scrivendo a Marco su WhatsApp. Oltre questi termini la quota resta all'Accademia.</p></div>
+      <div><p class="num">5</p><h3>La torta</h3><p>Potete portarla e mangiarla insieme dentro l'Accademia. Portate una busta: dopo la torta sistemate voi lo spazio, portate via tutto e lo lasciate come l'avete trovato.</p></div>
+      <div><p class="num">6</p><h3>Un'altra data o un altro orario</h3><p>Per meno di 8 bambini, per un altro orario o per una festa di domenica Marco prepara un preventivo: <a href="https://wa.me/393318743953?text=Ciao%20Marco!%20Vorrei%20un%20preventivo%20per%20una%20festa." target="_blank" rel="noopener">scrivete a Marco su WhatsApp</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block cta-section">
+  <div class="block-inner">
+    <h2 class="section-title">Scegliete il vostro sabato</h2>
+    <p>Formula, sabato, numero dei bambini: in pochi passi la prenotazione è fatta e la data è vostra.</p>
+    <a class="btn btn-primary" href="https://kataclimb.com/festa.html">Scegli il sabato e prenota</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p><strong>Accademia ArrampiKata RCC</strong> — Via Cassia 1634, Roma La Storta</p>
+  <p>Telefono <a href="tel:+390630890746">+39 06 3089 0746</a> · <a href="mailto:rccsegreteria@gmail.com">rccsegreteria@gmail.com</a></p>
+  <p>Altro: <a href="/corso-senior-over-60/">Senior 60+</a> · <a href="/libro-scalare-impossibile/">Libro</a> · <a href="/katacamp-arrampicata-estero/">Viaggi</a> · <a href="/diventa-istruttore/">Diventa Istruttore</a> · <a href="https://kataclimb.com/eventi.html" target="_blank" rel="noopener">Eventi</a></p>
+  <p style="margin-top: 16px;">© 1992–2026 Accademia RCC · Metodo KataClimb® di Marco Nescatelli</p>
+</footer>
+
+<a href="https://wa.me/393318743953?text=Ciao!%20Vorrei%20avere%20informazioni." class="wa-float" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="/assets/js/menu.js?v1" defer></script>
+</body>
+</html>

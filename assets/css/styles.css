@@ -1423,22 +1423,38 @@ header.site-nav .sub a:hover { color: var(--orange-deep); background: var(--crea
 header.site-nav .sub a.active { color: var(--terracotta); font-weight: 600; box-shadow: inset 3px 0 0 var(--orange); }
 header.site-nav .has-sub.open > .sub { display: block; }
 header.site-nav .has-sub::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px; }
-@media (hover: hover) and (min-width: 861px) {
+@media (hover: hover) and (min-width: 1041px) {
   header.site-nav .has-sub:hover > .sub,
   header.site-nav .has-sub:focus-within > .sub { display: block; }
 }
 header.site-nav .nav-links > li:last-child .sub { left: auto; right: 0; }
 
-/* 19 nov 2026: con la settima voce "Per arrampicatori" la riga a 17px non entra sotto i 1500px */
-@media (max-width: 1500px) and (min-width: 861px) {
-  header.site-nav .stone { font-size: 15px; letter-spacing: 0.12em; }
+/* 21 dic 2026 · menu-iscrizione v1.3 — NOVE VOCI SU UNA RIGA, MAI TAGLIATE (Marco 21 dic: voce "Feste").
+   Dal 4 dic (ottava voce "Percorsi interiori") la riga usciva dallo schermo: a 1440px "Contatti" era tagliata,
+   a 1280px sparivano "Scuole" e "Contatti". Ora la fascia delle voci usa tutta la larghezza dello schermo
+   (prima stava nella colonna da 1180px) e la misura delle voci segue lo schermo. Sotto 1041px: tasto MENU. */
+@media (min-width: 1041px) {
+  header.site-nav .nav-wrap > nav {
+    flex: 0 0 100vw;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+  header.site-nav .nav-links { justify-content: center; }
+  header.site-nav .stone { font-size: 13px; letter-spacing: 0.08em; padding-left: clamp(4px, calc((100vw - 960px) / 18), 14px); padding-right: clamp(4px, calc((100vw - 960px) / 18), 14px); }
 }
-@media (max-width: 1140px) and (min-width: 861px) {
-  header.site-nav .stone { font-size: 13px; letter-spacing: 0.08em; padding-left: 8px; padding-right: 8px; }
+@media (min-width: 1240px) {
+  header.site-nav .stone { font-size: 15px; letter-spacing: 0.12em; padding-left: clamp(5px, calc((100vw - 1140px) / 18), 20px); padding-right: clamp(5px, calc((100vw - 1140px) / 18), 20px); }
+}
+@media (min-width: 1700px) {
+  header.site-nav .stone { font-size: 17px; letter-spacing: 0.16em; padding-left: clamp(8px, calc((100vw - 1400px) / 18), 22px); padding-right: clamp(8px, calc((100vw - 1400px) / 18), 22px); }
 }
 
 /* ——— telefono e tablet stretto ——— */
-@media (max-width: 860px) {
+@media (max-width: 1040px) {
   header.site-nav .nav-wrap { padding-top: 12px; padding-bottom: 12px; }
   header.site-nav .logo img { height: 40px; }
   header.site-nav .nav-prenota { padding: 10px 18px; font-size: 14px; }
