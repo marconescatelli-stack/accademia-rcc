@@ -13,7 +13,9 @@ Noi rappresentiamo lo storico: tutto quello che facciamo deve lasciare traccia.
 ## Branch e deploy
 
 - Il branch di lavoro **e** di produzione è `nuovo-sito`.
-- `nuovo-sito` è collegato a Cloudflare Pages → **palestra-arrampicata-roma.it**.
+- `nuovo-sito` è pubblicato da **GitHub Pages** → **palestra-arrampicata-roma.it** (file `CNAME`). Verificato il 1 gen 2027: è GitHub Pages che serve il sito vero.
+- **Cloudflare Pages** (progetto `accademia-rcc`) è solo l'**anteprima**: costruisce ogni ramo e ogni pull request e dà un indirizzo `*.accademia-rcc.pages.dev`. Nelle impostazioni il comando di generazione e la directory di output devono restare **vuoti** (sito statico, niente `package.json`). Fino al 1 gen 2027 c'era `npm install && npm run build` e ogni pubblicazione su Cloudflare falliva, senza effetti sul sito vero: corretto da Marco quel giorno.
+- Testi nuovi mai visti da Marco: prima un ramo `claude/*` con pull request, così li guarda sull'anteprima Cloudflare; su `nuovo-sito` solo dopo il suo ok.
 - **Mai fare `push` senza conferma esplicita di Marco.** Il commit è consentito; il push richiede sempre un via libera diretto.
 - **Allineamento automatico, senza interrompere Marco.** Prima della prima modifica a un file, eseguire `git pull --rebase origin nuovo-sito` in silenzio. Non chiedere conferma, non annunciarlo. Parlarne solo se il pull fallisce per un conflitto: in quel caso fermarsi, dire quale file e aspettare Marco.
 - **Se il push viene rifiutato** perché su origin ci sono commit nuovi: `git pull --rebase`, poi push normale. Mai `--force`.
